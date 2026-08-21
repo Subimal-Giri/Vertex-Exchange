@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+
+html,
+body {
+  font-family: "IBM Plex Sans", ui-sans-serif, system-ui, sans-serif;
+  background-color: #060a14;
+}
+
+.font-display {
+  font-family: "Fraunces", "IBM Plex Sans", serif;
+}
+
+.font-mono-tag {
+  font-family: "IBM Plex Mono", ui-monospace, monospace;
+}
+
+.ve-focus:focus-visible {
+  outline: 1px solid #ffffff;
+  outline-offset: 1px;
+  border-radius: 6px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.001ms !important;
+    transition-duration: 0.001ms !important;
+  }
+}
