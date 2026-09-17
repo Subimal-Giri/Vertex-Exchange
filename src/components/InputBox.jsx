@@ -1,4 +1,4 @@
-import React, { useId, useState, useEffect } from 'react'
+import { useId, useState, useEffect } from 'react'
 
 function currencyToCountryCode(currency = "") {
     if (currency.toLowerCase() === "eur") {
@@ -73,4 +73,3 @@ function InputBox({
 }
 
 export default InputBox;
-
